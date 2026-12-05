@@ -230,7 +230,8 @@ disp("SIMULATION COMPLETED");
 disp("--------------------------------");
 
 ## OUTPUT: 
-<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/4d1a6bf3-51d6-4b9e-b254-4a34c513e3cc" />
+<img width="720" height="402" alt="image" src="https://github.com/user-attachments/assets/a224ea37-a198-4b9a-841b-ae732754febb" />
+
 
 
 ## RESULT: 
